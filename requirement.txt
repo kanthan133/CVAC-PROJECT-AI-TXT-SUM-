@@ -1,0 +1,10 @@
+# Core Python Software Dependencies
+streamlit>=1.40.0
+groq>=0.11.0
+pypdf>=5.0.0
+python-dotenv>=1.0.0
+
+# Recommended Hardware / Runtime Notes (for local execution):
+# - CPU: Dual-core or better (x86_64 or ARM64)
+# - RAM: Minimum 4 GB (8 GB+ recommended for larger PDFs)
+# - Network: Active internet connection required for Groq API calls
